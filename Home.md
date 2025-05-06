@@ -1,0 +1,17 @@
+# Advantages
+* Supports high-frequency requests
+* Low latency with dynamic routing
+* Hardware-accelerated TLS decoding
+* High reliability, running 24/7
+
+
+# Pricing
+* 100 USDC / month for 200 requests per second
+
+# How to Purchase
+Send payment to: `B8yPjeGuimnmBDJ5Wfi1doxLs5y5MoMtsF1fWuCWZj4Z` (USDC/USDT Supported)
+
+
+Then email your transaction hash or wallet address to: jitoproxy@gmail.com
+
+
