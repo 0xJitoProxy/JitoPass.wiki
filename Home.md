@@ -14,8 +14,7 @@ Bypass Jito's Rate-Limits and Boost MEV Performance.
 * 200 USDC / month for 400 requests per second
 
 # How to Purchase
-Send payment to: `B8yPjeGuimnmBDJ5Wfi1doxLs5y5MoMtsF1fWuCWZj4Z` (USDC/USDT Supported)
-
+Send USDC/USDT to: `B8yPjeGuimnmBDJ5Wfi1doxLs5y5MoMtsF1fWuCWZj4Z`
 
 Then email your transaction hash or wallet address to: jitoproxy@gmail.com
 
