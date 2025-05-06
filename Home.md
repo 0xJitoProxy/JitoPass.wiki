@@ -19,6 +19,8 @@ Send payment to: `B8yPjeGuimnmBDJ5Wfi1doxLs5y5MoMtsF1fWuCWZj4Z` (USDC/USDT Suppo
 
 Then email your transaction hash or wallet address to: jitoproxy@gmail.com
 
-# Example
+# How to use
+* Replace Jito's URL with our proxy endpoint
+
 ![image](https://github.com/user-attachments/assets/edf31e76-d0ee-45c2-af8e-5320ce9bb0ca)
 
